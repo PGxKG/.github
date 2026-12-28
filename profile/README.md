@@ -6,6 +6,7 @@ PGxKG (formerly PGxLOD) is a knowledge graph about pharmacogenomics (PGx).
 |---|---|
 | [pgxo](https://github.com/PGxKG/pgxo) | PGxO, a lightweight ontology to reconcile and trace PGx knowledge |
 | [ehr_studies](https://github.com/PGxKG/ehr_studies) | Manual RDF modeling of some results of EHR studies, to populate PGxKG |
+| [clinpgx2sql](https://github.com/PGxKG/clinpgx2sql) | Python scripts to transform ClinPGx (formerly PharmGKB) TSV files into a SQLite database |
 
 When citing PGxKG or PGxO, please use:
 
