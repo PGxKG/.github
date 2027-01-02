@@ -82,6 +82,10 @@ These papers complement the main one in [Citing](#-citing). Most of them use the
   * Rules to match PGx relationships from different sources
 * **[Scientific Data, 2020]** Legrand, J., Gogdemir, R., Bousquet, C., Dalleau, K., Devignes, M.-D., Digan, W., Lee, C.-J., Ndiaye, N.-C., Petitpain, N., Ringot, P., Smaïl-Tabbone, M., Toussaint, Y., & Coulet, A. PGxCorpus, a manually annotated corpus for pharmacogenomics. Scientific Data 7: 3 (2020). [Paper](https://doi.org/10.1038/s41597-019-0342-9) | [Code and data: PGxCorpus](https://github.com/practikpharma/PGxCorpus)
   * Corpus behind the PGx relationships extracted from the literature
+* **[EKAW DC, 2018]** Monnin, P. Discovering and Comparing Relational Knowledge, the Example of Pharmacogenomics. EKAW Doctoral Consortium 2018. [Paper](https://hal.inria.fr/hal-01955424)
+  * Framework to discover, represent, and compare PGx knowledge with Semantic Web technologies and Formal Concept Analysis, with PGxO and PGxLOD as first results
+* **[EKAW Workshop, 2018]** Monnin, P., Napoli, A., & Coulet, A. Data-Interlinking: the Seed of Knowledge Reconciliation in Pharmacogenomics. Abstract, workshop "Symbolic methods for data-interlinking" at EKAW 2018. [Abstract](https://hal.inria.fr/hal-01955262)
+  * How rules, ontologies, and links between data sets help to identify identical, more specific, or similar PGx relationships
 * **[NETTAB, 2017]** Monnin, P., Jonquet, C., Legrand, J., Napoli, A., & Coulet, A. PGxO: A very lite ontology to reconcile pharmacogenomic knowledge units. NETTAB 2017. [Paper](https://doi.org/10.7287/peerj.preprints.3140v1) | [Code: pgxo](https://github.com/PGxKG/pgxo)
   * First version of the PGxO ontology
 * **[J. Biomed. Semantics, 2017]** Dalleau, K., Marzougui, Y., Da Silva, S., Ringot, P., Ndiaye, N. C., & Coulet, A. Learning from biomedical linked data to suggest valid pharmacogenes. Journal of Biomedical Semantics 8: 16 (2017). [Paper](https://doi.org/10.1186/s13326-017-0125-1) | [Code: pgx-lod-mining](https://github.com/yassmarzou/pgx-lod-mining)
@@ -103,6 +107,19 @@ These papers complement the main one in [Citing](#-citing). Most of them use the
   * Early work on explaining adverse drug reactions (ADRs) with the graph
 * **[DL4KG@ESWC, 2019]** Monnin, P., Raïssi, C., Napoli, A., & Coulet, A. Knowledge Reconciliation with Graph Convolutional Networks: Preliminary Results. DL4KG@ESWC 2019: 48-56. [Paper](https://ceur-ws.org/Vol-2377/paper_6.pdf)
   * First experiments on matching PGx relationships with graph embeddings
+
+### French venues
+
+* **[JOBIM, 2022a]** Monnin, P., Legrand, J., & Coulet, A. PGxCorpus and PGxLOD: two shared resources for knowledge management in pharmacogenomics. Poster, JOBIM 2022. [Poster](https://hal.inria.fr/hal-03754888)
+  * Presentation of the corpus and the graph
+* **[JOBIM, 2022b]** Bresso, E., Monnin, P., Bousquet, C., Calvier, F.-É., Ndiaye, N.-C., Petitpain, N., Smaïl-Tabbone, M., & Coulet, A. Investigating ADR mechanisms with Explainable AI: a feasibility study with knowledge graph mining. Abstract, JOBIM 2022. [Abstract](https://hal.inria.fr/hal-03754898)
+  * Abstract of [BMC MIDM, 2021]
+* **[Santé & IA, 2022]** Monnin, P., Raïssi, C., Napoli, A., & Coulet, A. Combiner plongements de graphes et clustering pour l'alignement de connaissances pharmacogénomiques. Santé & IA 2022. [Paper, in French](https://hal.inria.fr/hal-03754776)
+  * Shortened French version of [Semantic Web, 2022]
+* **[Bulletin de l'AFIA, 2022]** Monnin, P., & Coulet, A. Étudier les mécanismes des effets indésirables des médicaments avec l'IA explicable : expériences avec la fouille de graphes de connaissances. Bulletin de l'AFIA 116: 37-40 (2022). [Article, in French](https://afia.asso.fr/wp-content/uploads/2022/05/116_avr22.pdf)
+  * Introduction to the work on explaining adverse drug reactions (ADRs)
+* **[1024, 2022]** Monnin, P., & Coulet, A. Projet ANR (2016-2021) "PractiKPharma" : extraction, comparaison et découverte de connaissances en pharmacogénomique. 1024 - Bulletin de la Société Informatique de France 19: 109-120 (2022). [Article, in French](https://doi.org/10.48556/SIF.1024.19.109)
+  * Overview of the project behind PGxLOD
 
 ## Contributors
 
