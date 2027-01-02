@@ -35,6 +35,7 @@ Versions 1 to 4 were named PGxLOD.
 | [pgxo](https://github.com/PGxKG/pgxo) | PGxO, a lightweight ontology to reconcile and trace PGx knowledge |
 | [ehr_studies](https://github.com/PGxKG/ehr_studies) | Manual RDF modeling of some results of EHR studies, to populate PGxKG |
 | [clinpgx2sql](https://github.com/PGxKG/clinpgx2sql) | Python scripts to transform ClinPGx (formerly PharmGKB) TSV files into a SQLite database |
+| [pgxkg-docker](https://github.com/PGxKG/pgxkg-docker) | Docker composition hosting PGxKG, with a SPARQL endpoint and a faceted browser |
 
 ## 📝 Citing
 
@@ -102,6 +103,20 @@ These papers complement the main one in [Citing](#-citing). Most of them use the
   * Early work on explaining adverse drug reactions (ADRs) with the graph
 * **[DL4KG@ESWC, 2019]** Monnin, P., Raïssi, C., Napoli, A., & Coulet, A. Knowledge Reconciliation with Graph Convolutional Networks: Preliminary Results. DL4KG@ESWC 2019: 48-56. [Paper](https://ceur-ws.org/Vol-2377/paper_6.pdf)
   * First experiments on matching PGx relationships with graph embeddings
+
+## Contributors
+
+* [Pierre Monnin](https://pmonnin.github.io/) (Inria Researcher within the [Wimmics](https://team.inria.fr/wimmics/) team)
+* [Adrien Coulet](https://heka.gitlabpages.inria.fr/team/members/coulet.html) (Inria Researcher within the [HeKA](https://heka.gitlabpages.inria.fr/) team)
+* [Joël Legrand](https://joel-legrand.fr/) ([MosAIk](https://mosaik.gitlabpages.inria.fr/site/) team, LORIA)
+
+## Previous contributors
+
+* Graziella Husson
+* Clément Jonquet
+* Melvin Moreau
+* Patrice Ringot
+* Andon Tchechmedjiev
 
 ## Acknowledgments
 
